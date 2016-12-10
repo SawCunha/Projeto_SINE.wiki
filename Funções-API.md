@@ -112,7 +112,9 @@ Retorna uma lista de vagas por Função e Cidade.
 Exemplo de retorno
 
 ```json
-[
+{
+  "error": 0,
+  "vagas": [
   {
     "id": 2817065,
     "titulo": "Vaga de emprego para Professor de Matemática de Ensino Médio em Barbacena / MG",
