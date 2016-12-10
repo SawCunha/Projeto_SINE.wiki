@@ -109,6 +109,53 @@ Retorna uma lista de vagas por Função e Cidade.
   * 1 - Ultimas vagas
   * 2 - Maior remuneração
 
+Exemplo de retorno
+
+```json
+[
+  {
+    "id": 2817065,
+    "titulo": "Vaga de emprego para Professor de Matemática de Ensino Médio em Barbacena / MG",
+    "descricao": "Professor de matemática formado, com experiência comprovada e disponibilidade de horários.",
+    "cidade": "Barbacena - MG",
+    "funcao": "Professor de Matemática de Ensino Médio",
+    "salario": null,
+    "empresa": null,
+    "url_sine": "http://www.sine.com.br/vagas-empregos-em-barbacena-mg/professor-de-matematica-de-ensino-medio/2817065"
+  },
+  {
+    "id": 2814182,
+    "titulo": "Vaga de emprego para Professor de Matemática de Ensino Médio em Barbacena / MG",
+    "descricao": "Professor de matemática com graduação na área, com disponibilidade no período da tarde e com experiência com ensino fundamental e médio.",
+    "cidade": "Barbacena - MG",
+    "funcao": "Professor de Matemática de Ensino Médio",
+    "salario": null,
+    "empresa": null,
+    "url_sine": "http://www.sine.com.br/vagas-empregos-em-barbacena-mg/professor-de-matematica-de-ensino-medio/2814182"
+  },
+  {
+    "id": 2877184,
+    "titulo": "Vaga de emprego para Professor de Matemática em Barbacena / MG",
+    "descricao": "Elaboração de aulas significativas e de avaliações contextualizadas. Elaboração de planejamentos, material didático e processo de avaliação escolar. \n...",
+    "cidade": "Barbacena - MG",
+    "funcao": "Professor de Matemática",
+    "salario": null,
+    "empresa": null,
+    "url_sine": "http://www.sine.com.br/vagas-empregos-em-barbacena-mg/professor-de-matematica/2877184"
+  },
+  {
+    "id": 2817869,
+    "titulo": "Vaga de emprego para Professor de Matemática em Barbacena / MG",
+    "descricao": "Aulas de reforço para alunos do ensino médio / fundamental. Pagamento proporcional à hora/aula             ministrada.",
+    "cidade": "Barbacena - MG",
+    "funcao": "Professor de Matemática",
+    "salario": "R$ 960,00",
+    "empresa": null,
+    "url_sine": "http://www.sine.com.br/vagas-empregos-em-barbacena-mg/professor-de-matematica/2817869"
+  }
+]
+```
+
 
 
 
