@@ -101,14 +101,15 @@ Retorna uma lista de vagas por Função e Cidade.
 `GET: vagas?idfuncao={idFuncao}&idcidade={idCidade}&numPagina={num}&tipoOrdenacao={1,2}`
 
 - idFuncao: Inteiro
-  - Quando este valor for 0 ou estiver ausente ele será ignorado e buscará vagas em todas as funções.
+  - Quando este valor for 0 ou estiver ausente retornará vagas em todas as funções.
 - idCidade: Inteiro
-  - Quando este valor for 0 ou estiver ausente ele será ignorado e buscará vagas em todas as cidades.
+  - Quando este valor for 0 ou estiver ausente retornará vagas em todas as cidades.
 - num: Inteiro
 - tipoOrdenacao: 1 ou 2;
+
   * 1 - Ultimas vagas
   * 2 - Maior remuneração
-
+  * Quando ausente recebe valor 1 por padrão.
 Exemplo de retorno
 
 ```json
