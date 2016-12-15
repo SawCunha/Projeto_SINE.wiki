@@ -159,11 +159,44 @@ Exemplo de retorno
 ]
 ```
 
+## Obter média salarial
+Retorna a média salarial da função.
 
+`GET: /media-salarial?idfuncao={idfuncao}`
 
+- idfuncao : Inteiro
 
-
-
-
-
-
+``` json
+{
+  "error": 0,
+  "media_salarial": {
+    "nome_funcao": "Vendedor",
+    "descricao_funcao": "Vender produtos, auxiliando os clientes na escolha, prestando informações sobre preços...",
+    "detalhes_funcao": {
+      "salarios": {
+        "pequena_empresa":{
+          "trainee": 1166.27,
+          "junior": 1341.21,
+          "pleno": 1542.39,
+          "senior": 1773.75,
+          "master": 2039.81
+        },
+        "media_empresa":{
+          "trainee": 1399.52,
+          "junior": 1609.45,
+          "pleno": 1850.87,
+          "senior": 2128.5,
+          "master": 2447.78
+        },
+        "grande_empresa":{
+          "trainee": 1679.43,
+          "junior": 1931.34,
+          "pleno": 2221.04,
+          "senior": 2554.2,
+          "master": 2937.33
+        }
+      }
+    }
+  }
+}
+```
