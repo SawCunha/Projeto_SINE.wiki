@@ -171,7 +171,7 @@ Retorna a média salarial da função.
   "error": 0,
   "media_salarial":{
     "nome_funcao": "Vendedor",
-    "descricao_funcao": "Vender produtos, auxiliando os clientes na escolha, prestando informações sobre preços, diferenças dos produtos, para atendimento ao cliente."
+    "descricao_funcao": "Vender produtos, auxiliando os clientes na escolha, prestando informações sobre preços, diferenças dos produtos, para atendimento ao cliente.",
     "salarios":{
       "pequena_empresa":{
         "trainee": 1166.27,
