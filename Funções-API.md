@@ -27,7 +27,7 @@ Exemplo de retorno.
 ## Obter uma função
 Obtém a ID da função desejada.
 
-`GET: http://localhost:10555/idfuncao/{funcao}`
+`GET: /idfuncao/{funcao}`
 
 - Funcao: String
 
@@ -98,7 +98,7 @@ Obtem a ID da cidade desejada.
 ## Listagem de vagas
 Retorna uma lista de vagas por Função e Cidade. 
 
-`GET: vagas?idfuncao={idFuncao}&idcidade={idCidade}&numPagina={num}&tipoOrdenacao={1,2}`
+`GET: /vagas?idfuncao={idFuncao}&idcidade={idCidade}&numPagina={num}&tipoOrdenacao={1,2}`
 
 - idFuncao: Inteiro
   - Quando este valor for 0 ou estiver ausente retornará vagas em todas as funções.
